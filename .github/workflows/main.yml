@@ -1,1 +1,2 @@
-
+git config --global user.name "shalinilalv"
+git config --global user.email "slal@mof.gov.qa"
